@@ -14,22 +14,19 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `hasMany` `shoppingCarts` association
 
 
-## `Items`
+## `Products
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer        | not null, primary key          |
-| `itemName`        | string (100)   | not null                       |
-| `itemDescription` | text      | not null                       |
-| `review`          | text      | not null                       |
+| `productName`        | string (100)   | not null                       |
+| `productDescription` | text      | not null                       |
 | `price`           | float     | not null       |
 | `shopperId`         | integer   | not null, foreign key          |
-| `cartId`         | integer   | not null, foreign key          |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
 - `shopperId` references `Users` table
-- `cartId` references `ShoppingCarts` table
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsToMany` `Users` associatio
 
@@ -39,12 +36,15 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer        | not null, primary key          |
+| `quantity`           | integer     | not null       |
 | `shopperId`         | integer   | not null, foreign key          |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
 - `shopperId` references `Users` table
-- Sequelize `hasMany` `items` association
+- Sequelize `hasMany` `CartItems` association
+- Sequelize `belongsTo` `Users' association
+
 
 ## `CartItems`
 
@@ -52,10 +52,29 @@ Schema for PostgresQL using Sequelize ORM
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer        | not null, primary key          |
 | `cartId`         | integer   | not null, foreign key          |
+| `productId`         | integer   | not null, foreign key          |
 | `price`           | float     | not null       |
-| `quantity`           | integer     | not null       |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
 - `cartId` references `ShoppingCarts` table
-- Sequelize `hasMany` `items` association
+- `productId` references `productCarts` table
+- 'belongsTo' Carts
+- 'belongsTo' Products
+
+## `Reviews`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer        | not null, primary key          |
+| `productId`           | integer     | not null, foreign key       |
+| `reviewId`         | integer   | not null, foreign key          |
+| `reviewText`           | text     | not null       |
+| `createdAt`       | datetime  | not null                       |
+| `updatedAt`       | datetime  | not null                       |
+
+
+- Sequelize `belongsTo` `Users' association
+- Sequelize `belongsTo` `Product' association
+
+
