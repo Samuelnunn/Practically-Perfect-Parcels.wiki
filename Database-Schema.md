@@ -5,21 +5,21 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type   | details                   |
 |:------------------|:-----------:|:--------------------------|
 | `id`              | integer     | not null, primary key     |
-| `firstName`           | varchar(200)| not null, unique          |
-| `lastName`           | varchar(200)| not null, unique          |
-| `email`           | varchar(200)| not null, unique          |
+| `firstName`           | varchar(100)| not null         |
+| `lastName`           | varchar(100)| not null        |
+| `email`           | varchar(100)| not null, unique          |
 | `hashedPassword`  | varchar(20) | not null                  |
 | `createdAt`       | datetime    | not null                  |
 | `updatedAt`       | datetime    | not null                  |
 - Sequelize `hasMany` `shoppingCarts` association
-
+- Sequelize `hasMany` `Products` association
 
 ## `Products
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer        | not null, primary key          |
-| `productName`        | string (100)   | not null                       |
+| `productName`        | varchar (100)   | not null                       |
 | `productDescription` | text      | not null                       |
 | `price`           | float     | not null       |
 | `shopperId`         | integer   | not null, foreign key          |
@@ -27,8 +27,8 @@ Schema for PostgresQL using Sequelize ORM
 | `updatedAt`       | datetime  | not null                       |
 
 - `shopperId` references `Users` table
-- Sequelize `belongsTo` `Users` association
-- Sequelize `belongsToMany` `Users` associatio
+
+
 
 
 ## `ShoppingCarts`
@@ -68,7 +68,7 @@ Schema for PostgresQL using Sequelize ORM
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer        | not null, primary key          |
 | `productId`           | integer     | not null, foreign key       |
-| `reviewId`         | integer   | not null, foreign key          |
+| `reviewerId`         | integer   | not null, foreign key          |
 | `reviewText`           | text     | not null       |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
