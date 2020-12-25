@@ -1,5 +1,3 @@
-![](https://drawsql.app/app-academy-16/diagrams/practically-perfect-parcels)
-Schema for PostgresQL using Sequelize ORM
 
 
 ## `Users`
