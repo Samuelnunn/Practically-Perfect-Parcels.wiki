@@ -1,5 +1,3 @@
-Welcome to the Practically Perfect Parcels wiki!
-
 Minimum Viable Product Feature List
 
 ## 1. Hosting on Heroku
