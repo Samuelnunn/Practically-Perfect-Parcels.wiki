@@ -1,5 +1,9 @@
 Schema for PostgresQL using Sequelize ORM
 
+
+
+
+
 ## `Users`
 
 | column name       | data type   | details                   |
