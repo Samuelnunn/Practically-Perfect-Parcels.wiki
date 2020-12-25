@@ -27,7 +27,7 @@ Minimum Viable Product Feature List
 - will be able to review items once logged in. 
 - Users will be able to edit their own reviews. 
 
-## 5. Search
+## 6. Search
 
 - Users will be able to search for products using key words and filter accordingly 
 
