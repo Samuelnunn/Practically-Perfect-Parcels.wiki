@@ -22,7 +22,6 @@
 | `productName`        | varchar (100)   | not null                       |
 | `productDescription` | text      | not null                       |
 | `price`           | float     | not null       |
-| `shopperId`         | integer   | not null, foreign key          |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
@@ -41,7 +40,6 @@
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `shopperId` references `Users` table
 - Sequelize `hasMany` `CartItems` association
 - Sequelize `belongsTo` `Users' association
 
@@ -53,12 +51,14 @@
 | `id`              | integer        | not null, primary key          |
 | `cartId`         | integer   | not null, foreign key          |
 | `productId`         | integer   | not null, foreign key          |
+| `shopperId`         | integer   | not null, foreign key          |
 | `price`           | float     | not null       |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
 - `cartId` references `ShoppingCarts` table
 - `productId` references `productCarts` table
+- `shopperId` references `Users` table
 - 'belongsTo' Carts
 - 'belongsTo' Products
 
