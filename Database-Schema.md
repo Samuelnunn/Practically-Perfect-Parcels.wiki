@@ -58,7 +58,7 @@
 | `updatedAt`       | datetime  | not null                       |
 
 - `cartId` references `ShoppingCarts` table
-- `productId` references `productCarts` table
+- `productId` references `Products` table
 - `shopperId` references `Users` table
 - 'belongsTo' Carts
 - 'belongsTo' Products
