@@ -14,7 +14,7 @@
 - Sequelize `hasMany` `shoppingCarts` association
 - Sequelize `hasMany` `Products` association
 
-## `Products
+## `Products`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
