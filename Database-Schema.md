@@ -7,6 +7,7 @@
 | `id`              | integer     | not null, primary key     |
 | `firstName`           | varchar(100)| not null         |
 | `lastName`           | varchar(100)| not null        |
+| `username`              | varchar(30)     | not null   |
 | `email`           | varchar(100)| not null, unique          |
 | `hashedPassword`  | varchar(20) | not null                  |
 | `createdAt`       | datetime    | not null                  |
