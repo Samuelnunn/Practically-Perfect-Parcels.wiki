@@ -26,7 +26,7 @@
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `shopperId` references `Users` table
+
 
 
 
